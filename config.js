@@ -1,5 +1,7 @@
-// Адрес API бота.
-//  • Приложение открыто с самого бота (https://<ваш-сервис>.onrender.com/app/) — оставьте пустую строку.
-//  • Приложение лежит на другом хосте (например, GitHub Pages: https://phoneray.github.io) —
-//    впишите сюда адрес бота на Render, например "https://phoneray-bot.onrender.com" (без слеша в конце).
+// Адрес API бота на Render (без слеша в конце).
 window.PHONERAY_API = "https://phonebot-jyma.onrender.com";
+// Тестовый режим: true = приложение работает без регистрации и без бота (данные-заглушки, ничего не сохраняется в боте).
+// Когда будете готовы к реальной работе — поставьте false.
+window.PHONERAY_DEMO = true;
+// Фон карточки профиля: "video" — видео profile-bg.mp4/.webm, "animation" — анимация «поле течения» на canvas.
+window.PHONERAY_PROFILE_BG = "video";
